@@ -15,6 +15,7 @@ ya se puede actualizar desde Gnu/Linux, con un programa java que viene junto con
 
 Desde la web se compilan los [programas de ejemplo](https://developer.mbed.org/platforms/ST-Nucleo-F411RE/) y una vez compilados descargamos el binario y se guarda en el dispositivo NUCLEO y automáticamente se carga en la tarjeta.
 
-Para compilar con gcc, primero instalar el compilador para ARM:
+Para compilar con gcc, primero instalar el compilador para ARM Embedded:
 `root@debian:~# apt install gcc-arm-none-eabi`
 
+Desde el compilador online mbed, [exportar el código](https://developer.mbed.org/handbook/Exporting-to-GCC-ARM-Embedded) 
