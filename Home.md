@@ -12,3 +12,5 @@ ya se puede actualizar desde Gnu/Linux, desde un programa java:
 java -jar STLinkUpgrade.jar
 
 Desde la web se compilan los programas de ejemplo y una vez compilados descargamos el binario y se guarda en el dispositivo NUCLEO y automáticamente se carga en la tarjeta.
+
+Toca investigar como cmpilar con gcc sin necesidad de acceder a la web de mbed.
