@@ -11,7 +11,4 @@ http://www.st.com/content/st_com/en/products/embedded-software/development-tool-
 ya se puede actualizar desde Gnu/Linux, desde un programa java:
 java -jar STLinkUpgrade.jar
 
-
-screen /dev/ttyACM0
-
-Para esta tarjeta en concreto, hay que registrarse en la web 
+Desde la web se compilan los programas de ejemplo y una vez compilados descargamos el binario y se guarda en el dispositivo NUCLEO y automáticamente se carga en la tarjeta.
