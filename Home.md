@@ -8,7 +8,7 @@ http://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation
 He actualizado el firmware (hay que registrarse para descargarlo) desde esta dirección:
 http://www.st.com/content/st_com/en/products/embedded-software/development-tool-software/stsw-link007.html
 
-ya se puede actualizar desde Gnu/Linux, desde un programa java:
+ya se puede actualizar desde Gnu/Linux, desde un programa java que se descarga desde aqui :
 java -jar STLinkUpgrade.jar
 
 Desde la web se compilan los programas de ejemplo y una vez compilados descargamos el binario y se guarda en el dispositivo NUCLEO y automáticamente se carga en la tarjeta.
