@@ -19,3 +19,5 @@ Para compilar con gcc, primero instalar el compilador para ARM Embedded:
 `root@debian:~# apt install gcc-arm-none-eabi`
 
 Desde el compilador online mbed, [exportar el código](https://developer.mbed.org/handbook/Exporting-to-GCC-ARM-Embedded) 
+
+Si quieres usar el entorno de Arduino para programar esta tarjeta visita esta web [stm32duino](http://www.stm32duino.com/index.php)
