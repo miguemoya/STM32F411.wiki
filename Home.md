@@ -13,6 +13,6 @@ He actualizado el firmware (hay que registrarse para descargarlo) desde esta dir
 ya se puede actualizar desde Gnu/Linux, con un programa java que viene junto con el firmware, se ejecuta con
 `java -jar STLinkUpgrade.jar`  este mismo programa se encarga de detectar el firmware que tiene en la tarjeta y de bajar el nuevo firmware y actualizarlo.
 
-Desde la web se compilan los programas de ejemplo y una vez compilados descargamos el binario y se guarda en el dispositivo NUCLEO y automáticamente se carga en la tarjeta.
+Desde la web se compilan los [programas de ejemplo](https://developer.mbed.org/platforms/ST-Nucleo-F411RE/) y una vez compilados descargamos el binario y se guarda en el dispositivo NUCLEO y automáticamente se carga en la tarjeta.
 
 Toca investigar como compilar con gcc sin necesidad de acceder a la web de mbed.
