@@ -7,8 +7,8 @@ En esta dirección se encuentra toda la información:
 
 
 
-He actualizado el firmware (hay que registrarse para descargarlo) desde esta dirección:
-http://www.st.com/content/st_com/en/products/embedded-software/development-tool-software/stsw-link007.html
+He actualizado el firmware (hay que registrarse para descargarlo) desde esta dirección 
+[firmware stm32f411](http://www.st.com/content/st_com/en/products/embedded-software/development-tool-software/stsw-link007.html)
 
 ya se puede actualizar desde Gnu/Linux, desde un programa java que se descarga desde aqui :
 java -jar STLinkUpgrade.jar
