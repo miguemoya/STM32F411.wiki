@@ -10,8 +10,8 @@ En esta dirección se encuentra toda la información:
 He actualizado el firmware (hay que registrarse para descargarlo) desde esta dirección 
 [firmware stm32f411](http://www.st.com/content/st_com/en/products/embedded-software/development-tool-software/stsw-link007.html)
 
-ya se puede actualizar desde Gnu/Linux, desde un programa java que se descarga desde aqui :
-java -jar STLinkUpgrade.jar
+ya se puede actualizar desde Gnu/Linux, con un programa java que viene junto con el firmware, se ejecuta con
+java -jar STLinkUpgrade.jar  este mismo programa se encarga de detectar el firmware que tiene en la tarjeta y de bajar el nuevo firmware y actualizarlo.
 
 Desde la web se compilan los programas de ejemplo y una vez compilados descargamos el binario y se guarda en el dispositivo NUCLEO y automáticamente se carga en la tarjeta.
 
